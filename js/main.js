@@ -2,7 +2,21 @@
 const channels = [
     { id: '2yhmgUo4nu4', name: 'CONCEITOS FUNDAMENTAIS DE PRIMEIROS SOCORROS' },
     { id: 'Qp4-VS8afQs', name: 'ENGASGO + PARADA CARDIORESPIRATÓRIA (SBV)' },
-    { id: 'ALAp0fuiwdY', name: 'PRIMEIROS SOCORROS EM EMERGÊNCIAS CLÍNICAS E TRAUMÁTICAS' }
+    { id: 'ALAp0fuiwdY', name: 'PRIMEIROS SOCORROS EM EMERGÊNCIAS CLÍNICAS E TRAUMÁTICAS' },
+    { id: 'dVD_GPw0S9A', name: 'LIVE FINAL | COMO SE TORNAR INSTRUTOR(A) DE PRIMEIROS SOCORROS' },
+    { id: 'rpUiZ0qtJ-A', name: '[Gratuito] Curso de Primeiros Socorros com ênfase na lei Lucas | VERSÃO 2023 | Carga horária de 20h*' },
+    { id: 'eZo62qWyYlA', name: 'LIVE | Como se tornar instrutor(a) de primeiros socorros para atuar com foco na lei Lucas.' },
+    { id: 'VMT3Toi05Nc', name: 'Formação de Instrutores de Primeiros Socorros | Foco na lei Lucas | INSCRIÇÕES ANTECIPADAS' },
+    { id: 'nDi8XczI_Ms', name: 'Os 9 certificados das formações de Instrutores do IBRAPH | Carga horária total de 240 HORAS' },
+    { id: '_UKv9OyDNf4', name: 'Certificado de 20h do curso de Primeiros Socorros com ênfase na lei Lucas (+ Omissão de Socorro)' },
+    { id: 'wbnc9WBDhB8', name: 'Cadeia Canadense de Sobrevivência em Primeiros Socorros | Canadian Red Cross' },
+    { id: 'GPDZkNDhL7A', name: 'LIVE | Formatura Formação de Instrutores Profissionais (FIPS) | Turma 2023.1' },
+    { id: 'njJPvvMihFs', name: 'First Aider x First Responder x Paramédico, e no Brasil, como fica essa divisão? Primeiros Socorros' },
+    { id: 'oNQymfgoNZs', name: 'Engasgo em Cadeirantes, o que fazer? (+ Relato de um Caso Real)' },
+    { id: 'LrEpnOyVp3g', name: 'LIVE | Lei Lucas: Como Capacitar e Certificar as Escolas' },
+    { id: 'uyQ3IsnASG8', name: 'Fim de um ciclo para início de um novo + homenagem de Haylla' },
+    { id: '22MHterj2G0', name: 'Como OBTER e BAIXAR o seu CERTIFICADO de 20h do curso de Primeiros Socorros | Versão 2023' },
+    { id: 'FBnyOXNb1Cw', name: '3 Dicas Simples para Nunca Engasgar' }
 ];
 
 // Estado atual
